@@ -1,1 +1,5 @@
+<<<<<<< HEAD
 hii f.txt
+=======
+hi f.txt
+>>>>>>> origin/second
